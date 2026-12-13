@@ -1,5 +1,3 @@
-# Name: CLaude Watson
-# UID: U72087839
 # Area of composite shape - To read 3 values and determine the area of a shaded region.
 
 import math
