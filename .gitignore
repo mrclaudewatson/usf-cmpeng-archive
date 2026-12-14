@@ -1,0 +1,12 @@
+# macOS system files
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# Microsoft Office temporary files
+~$*
+
+# Temporary files
+*.tmp
